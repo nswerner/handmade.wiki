@@ -1,9 +1,9 @@
 Welcome to the handmade wiki!
 
 # Handmade Design Documents
-<> link to live <>
+View Live 
 
-* MVP list
+* [MVP List](https://github.com/r0ckf0rd/handmade/wiki/MVP-List)
 * Schema
 * Sample State
 * Frontend routes and components
