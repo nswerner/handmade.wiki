@@ -1,5 +1,5 @@
 # MVP List
-handmade, an Etsy clone, is a platform for buying and/or selling quality handmade goods.
+handmade, an Etsy clone, is a platform for people to buy and/or sell quality handmade goods.
 
 ## 1. Hosting on Heroku (03/26/2019)
 
@@ -14,20 +14,22 @@ handmade, an Etsy clone, is a platform for buying and/or selling quality handmad
 * Products have a price, description, reviews, stock, and at least one picture
 * Products have an associated merchant and display the merchant's information 
 
-## 4. Shopping Cart 
+## 4. Shopping Cart (04/01/2019, 3 days)
 * Shopping carts are unique to a user and private
+* Shopping users can alter the quantity of individual products in their cart
+* Products in the shopping cart persist across sessions
 * Shopping users can view their order history
-* Logged in users can remove items from their cart
 
-## 5. Comments / Reviews (04/11/2018, 1 day)
-* Users have a private dashboard of other user's chirps
-* Users have a public profile of their own chirps
-## 6. Search (04/12/2018, 1 day)
-* Users can search for other users through text to see that user's profile
-## 7. Production README (04/13/2018, 0.5 days)
+## 5. Reviews (04/04/2019, 1 day)
+* Products feature reviews from previous purchasers
+* Shopping Users can complete a review of an item
 
+## 6. Search (04/05/2019, 1 day)
+* Users can search for products
 
+## Categories (04/06/2019, 1 day)
+* Merchants can post their products by category
+* Shoppers can view products for sale by category
 
-Bonus: Categories
-Bonus: Favorites
+## 7. Production README (04/07/2019, 0.5 days)
 
