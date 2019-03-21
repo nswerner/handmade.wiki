@@ -19,8 +19,9 @@
 
 * `username` is indexed and unique
 * `email` is indexed and unique
-* `session_token` is indexed and unique
+* `session_token` is indexed and unique\
 
+<br/>
 
 # Products
 ***
@@ -35,8 +36,9 @@
 
 * `product_name` is indexed
 * `user_id` is indexed and references the merchant who listed the product
-* the relationship between `product_name` and `user_id` is indexed and unique to ensure that a user cannot post the same product multiple times
+* the relationship between `product_name` and `user_id` is indexed and unique to ensure that a user cannot post the same product multiple times\
 
+<br/>
 
 # Product Images
 ***
@@ -48,8 +50,9 @@
 | `image_url`     | string        | not null                     |
 
 * joins table for storing many images for one product
-* `product_id` is indexed and not unique 
+* `product_id` is indexed and not unique\
 
+<br/>
 
 # Product Categories
 ***
@@ -61,8 +64,9 @@
 | `category`      | string        | not null                     |
 
 * joins table for storing many categories for one product
-* `product_id` is indexed and not unique 
+* `product_id` is indexed and not unique\ 
 
+<br/>
 
 # Shopping Carts
 ***
@@ -76,8 +80,9 @@
 
 * the relationship between `user_id` and `product_id` is indexed and unique
 * `user_id` references a shopping User
-* `product_id` refers to a Product
+* `product_id` refers to a Product 
 
+<br/>
 
 # Reviews
 ***
