@@ -4,7 +4,7 @@ Welcome to the handmade wiki!
 View Live 
 
 * [MVP List](https://github.com/r0ckf0rd/handmade/wiki/MVP-List)
-* [Database Scheme](https://github.com/r0ckf0rd/handmade/wiki/Database-Schema)
+* [Database Schema](https://github.com/r0ckf0rd/handmade/wiki/Database-Schema)
 * Sample State
 * Frontend routes and components
 * Backend routes
