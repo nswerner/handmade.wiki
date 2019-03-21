@@ -72,10 +72,24 @@
 | `quantity`      | integer       | not null                     |
 | `product_id`    | integer       | not null, index, foreign key |
 | `user_id`       | integer       | not null, index, foreign key |
+| `order_id`      | integer       | not null, index, foreign key |
 
 * the relationship between `user_id` and `product_id` is indexed and unique
 * `user_id` references a shopping User
-* `product_id` refers to a Product 
+* `product_id` refers to a Product
+* `order_id` references a transaction on the Orders table
+
+
+<br/>
+
+# Orders
+
+| column name     | data type     | details                      |
+| :-------------- |:--------------| :----------------------------|
+| `id`            | integer       | not null, primary key        |
+| `user_id`       | integer       | not null, index, foreign key |
+
+* `user_id` references a shopping User
 
 <br/>
 
