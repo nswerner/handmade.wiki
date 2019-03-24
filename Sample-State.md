@@ -92,10 +92,12 @@
         4: {
             id: 4,
             userId: 14,
+            cartItems: [126]
         },
         5: {
             id: 5,
             userId: 14,
+            cartItems: [182, 183]
         },   
     },
     shoppingCartItems: {
@@ -146,23 +148,31 @@
             rating: 5,
             body: "What an amazing ring! My husband absolutely loved it!",
         },
-        10: {
-            id: 10,
-            userId: 16,
+        22: {
+            id: 22,
+            userId: 14,
+            productId: 2,
+            rating: 5,
+            body: "Love Love Love these dancing plants!"
+        },
+        26: {
+            id: 26,
+            userId: 14,
             productId: 1,
             rating: 5,
             body: "You're a star!"
-        },
+        }
     },    
   ui: {
     loading: true/false
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    checkout: ["Invalid billing/shipping information"],
+    checkout: ["Invalid billing/shipping information"]
   },
   session: { 
      currentUserId: 14,
+     currentUserName: "gr00t"
   }
 }
 
