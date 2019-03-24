@@ -33,7 +33,7 @@
         productIds: [1],
         purchaseIds: [],
         reviewIds: [],
-        saleIds: [2, 12],
+        saleIds: [6, 16],
         image_url: "...jpg",
         gender: "Male",
         location: "Topeka, Kansas",
@@ -47,16 +47,17 @@
       14: {
         id: 14,
         username: "gr00t",
-        productIds: [2],
+        productIds: [],
         purchaseIds: [6, 16],
-        reviewIds: [8],
-        saleIds: [43, 56, 87],
+        reviewIds: [8, 22, 26],
+        saleIds: [],
         image_url: "...jpg",
         gender: "Female",
         location: "Los Angeles, California",
         birthday: 03/21/1968,
         about: "",
         material: "",
+      }
     },
     productImages: {
         6: { 
@@ -90,27 +91,51 @@
     shoppingCart: {
         4: {
             id: 4,
-            userId: 84,
-            productId: 1,
-            quantity: 2,
-            orderId: 8
+            userId: 14,
         },
         5: {
             id: 5,
-            userId: 84,
-            productId: 2,
-            quantity: 4,
-            orderId: 8
+            userId: 14,
         },   
     },
+    shoppingCartItems: {
+       126: {
+             id: 126,
+             cartId: 4,
+             productId: 1,
+             quantity: 1,
+             unitPrice: 4699.00,
+             totalCost: 4699.00
+       },
+       182: {
+             id: 182,
+             cartId: 5,
+             productId: 2,
+             quantity: 3,
+             unitPrice: 9.99,
+             totalCost: 29.97
+       },
+       183: {
+             id: 183,
+             cartId: 5,
+             productId: 1,
+             quantity: 1,
+             unitPrice: 4699.00,
+             totalCost: 4699.00
+        }
+    }
     Orders: {
         6: {
             id: 6,
-            user_id: 14
+            user_id: 14,
+            cart_id: 4,
+            orderCost: 4699.00
         },
         16: {
             id: 16,
             user_id: 14,
+            cart_id: 5,
+            orderCost: 4728.97.00
         },
     },
     Reviews: {
@@ -134,8 +159,11 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
+    checkout: ["Invalid billing/shipping information"],
   },
-  session: { currentUserId: 14 }
+  session: { 
+     currentUserId: 14,
+  }
 }
 
 ```
