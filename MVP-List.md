@@ -9,8 +9,7 @@ handmade, an Etsy clone, is a platform for people to buy and/or sell quality han
 * Users can't use certain features without logging in (purchasing or selling products)
 
 ## 3. Product Listings (03/28/2019, 2 days)
-* Merchant users can list products for sale
-* Merchants can manage their listed products
+* Merchant users can list/manage products for sale (create listings; update price, photos, stock; delete listings)
 * Products have a price, description, reviews, stock, and at least one picture
 * Products have an associated merchant and display the merchant's information 
 
@@ -25,11 +24,13 @@ handmade, an Etsy clone, is a platform for people to buy and/or sell quality han
 * Shopping Users can complete a review of an item
 
 ## 6. Search (04/03/2019, 1 day)
-* Users can search for products
+* Users can search for products by product title and price ranges
 
-## 7. Categories (04/04/2019, 1 day)
+## 7. Production README (04/05/2019, 0.5 days)
+
+## 8. BONUS: Categories (04/04/2019, 1 day)
 * Merchants can post their products by category
 * Shoppers can view products for sale by category
 
-## 8. Production README (04/05/2019, 0.5 days)
+
 
