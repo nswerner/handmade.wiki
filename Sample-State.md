@@ -137,7 +137,7 @@
             id: 16,
             user_id: 14,
             cart_id: 5,
-            orderCost: 4728.97.00
+            orderCost: 4728.97
         },
     },
     Reviews: {
