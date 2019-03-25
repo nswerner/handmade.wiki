@@ -9,11 +9,11 @@
 | `password_digest`   | string        | not null                    |
 | `cart_id`           | string        | not null, indexed, unique   |
 | `image_url`         | string        | not null                    |
-| `gender`            | string        | not null                    |
-| `city`              | string        | not null                    |
-| `birthday`          | date          | not null                    |
-| `about`             | text          | not null                    |
-| `favorite_material` | string        | not null                    |
+| `gender`            | string        |                             |
+| `city`              | string        |                             |
+| `birthday`          | date          |                             |
+| `about`             | text          |                             |
+| `favorite_material` | string        |                             |
 | `created_at`        | timestamp     | not null                    |
 | `updated_at`        | timestamp     | not null                    |     
 
@@ -35,6 +35,8 @@
 | `description`   | text          | not null                     |
 | `price`         | float         | not null                     |
 | `user_id`       | integer       | not null, index, foreign key |
+| `created_at`    | timestamp     | not null                     |
+| `updated_at`    | timestamp     | not null                     |
 
 * `product_name` is indexed
 * `user_id` is indexed and references the merchant who listed the product
@@ -52,6 +54,8 @@
 | `id`            | integer       | not null, primary key        |
 | `product_id`    | integer       | not null, index, foreign key |
 | `image_url`     | string        | not null                     |
+| `created_at`    | timestamp     | not null                     |
+| `updated_at`    | timestamp     | not null                     |
 
 * joins table storing many images for one product
 * `product_id` is indexed and not unique
@@ -65,6 +69,8 @@
 | :-------------- |:--------------| :----------------------------|
 | `id`            | integer       | not null, primary key        |
 | `user_id`       | integer       | not null, index, foreign key |
+| `created_at`    | timestamp     | not null                     |
+| `updated_at`    | timestamp     | not null                     |
 
 * `user_id` references a shopping `User`
 * A `Shopping Cart` belongs to a `User` and has many `Shopping Cart Items`
@@ -79,6 +85,8 @@
 | `quantity`      | integer       | not null                     |
 | `product_id`    | integer       | not null, index, foreign key |
 | `cart_id`       | integer       | not null, index, foreign key |
+| `created_at`    | timestamp     | not null                     |
+| `updated_at`    | timestamp     | not null                     |
 
 
 * the relationship between `cart_id` and `product_id` is indexed and unique
@@ -107,6 +115,8 @@
 | `email_address`    | string        | not null                             |
 | `telephone_number` | string        | not null                             |
 | `fulfilled`        | boolean       | not null                             |
+| `created_at`       | timestamp     | not null                             |
+| `updated_at`       | timestamp     | not null                             |
 
 * Each `Order` belongs to a `Shopping Cart`, which holds references to many `Shopping Cart Items`
 * Each `Order` takes a 'snapshot' of the `User` at the time of checkout. This will provide a record of the `User's` details at the time of purchase which otherwise would have been lost if the `User` changed their details
@@ -122,6 +132,8 @@
 | `rating`        | integer       | not null, range (0 - 5)      |
 | `product_id`    | integer       | not null, index, foreign key |
 | `user_id`       | integer       | not null, index, foreign key |
+| `created_at`    | timestamp     | not null                     |
+| `updated_at`    | timestamp     | not null                     |
 
 * the relationship between `user_id` and `product_id` is indexed and unique (a user can review an item only once)
 * Each `Review` belongs to the `User` who purchased it
@@ -136,6 +148,8 @@
 | `id`            | integer       | not null, primary key        |
 | `product_id`    | integer       | not null, index, foreign key |
 | `category`      | string        | not null                     |
+| `created_at`    | timestamp     | not null                     |
+| `updated_at`    | timestamp     | not null                     |
 
 * joins table for storing many categories for one product
 * `product_id` is indexed and not unique 
