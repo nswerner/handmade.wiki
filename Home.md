@@ -6,7 +6,7 @@ View Live
 * [MVP List](https://github.com/r0ckf0rd/handmade/wiki/MVP-List)
 * [Database Schema](https://github.com/r0ckf0rd/handmade/wiki/Database-Schema)
 * [Sample State](https://github.com/r0ckf0rd/handmade/wiki/Sample-State)
-* Frontend routes and components
+* [Front-End Routes](https://github.com/r0ckf0rd/handmade/wiki/Front-End-Routing)
 * [Back-End Routes](https://github.com/r0ckf0rd/handmade/wiki/Back-End-Routing)
 
 
