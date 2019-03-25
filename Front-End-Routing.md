@@ -23,6 +23,8 @@ The following routes, defined in App, will render components between NavBar and 
     * `UserReviews`
   * /users/:userId/orders
     * `UserOrders`
+  * /users/:userId/sales
+    * `UserSales`
   * /users/:userId/cart
     * `UserCart`
 * /products
