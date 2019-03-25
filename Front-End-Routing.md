@@ -12,29 +12,29 @@ Our components are organized as follows:
 The following routes, defined in App, will render components between NavBar and Footer.
 
 * /
-  * Feed
+  * `Feed`
 * /login
-  * SessionForm
+  * `SessionForm`
 * /signup
-  * SessionForm
+  * `SessionForm`
 * /users/:userId
-  * UserProfile
+  * `UserProfile`
   * /users/:userId/reviews
-    * UserReviews
+    * `UserReviews`
   * /users/:userId/orders
-    * UserOrders
+    * `UserOrders`
   * /users/:userId/cart
-    * UserCart
+    * `UserCart`
 * /products
-  * ProductIndex
+  * `ProductIndex`
 * /products/:productId
-  * ProductIndexItem
+  * `ProductIndexItem`
 * /products/new
-  * ProductForm
+  * `ProductForm`
 * /products/:productId/edit
-  * ProductForm
+  * `ProductForm`
   * /products/:productId/reviews
-    * ReviewsIndex
+    * `ReviewsIndex`
 
 
 
