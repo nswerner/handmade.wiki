@@ -1,5 +1,5 @@
 # HTML
-* `GET /` `StaticPagesController#root`
+* `GET /' StaticPagesController#root
 # API Endpoints
 ## users
 * `GET /api/users/:id` - returns the users information including: profile information, orders, sales, listed products, and reviews
@@ -14,12 +14,18 @@
 * `PATCH /api/products/:id` - edit a product
 * `DELETE /api/products/:id` - remove a product
 ## shopping cart
-* `PATCH /api/carts/:id` - update a shopping cart
+* `GET /api/carts/:id` - show a shopping cart
+## shopping cart items
+* `POST /api/carts/:id/items/` - add a product to a shopping cart
+* `UPDATE /api/carts/:cartId/items/:id` - update a shopping cart item's quantity
+* `DELETE /api/carts/:cartId/items/:id` - remove an item from the shopping cart
 ## orders
-* `POST /api/orders/` - place an order
+* `GET /api/users/:userId/orders/` - index of a user's orders
+* `GET /api/users/:userId/orders/:id` - returns a particular order
+* `POST /api/users/:userId/orders/` - place an order
 ## reviews
 * `POST /api/products/:id/reviews` - creates a product review
-* `PATCH /api/products/:id/reviews/:reviewId` - edit a product review
+* `PATCH /api/products/:productId/reviews/:id` - edit a product review
 
 
 <br/>
