@@ -172,7 +172,6 @@
   },
   session: { 
      currentUserId: 14,
-     currentUserName: "gr00t"
   }
 }
 
