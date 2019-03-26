@@ -105,13 +105,7 @@
 | `cart_id`          | integer       | not null, index, foreign key, unique |
 | `order_total`      | float         | not null                             |
 | `billing_address`  | string        | not null                             |
-| `billing_city`     | string        | not null                             |
-| `billing_state`    | string        | not null                             |
-| `billing_zip`      | string        | not null                             |
 | `shipping_address` | string        | not null                             |
-| `shipping_city`    | string        | not null                             |
-| `shipping_state`   | string        | not null                             |
-| `shipping_zip`     | string        | not null                             |
 | `email_address`    | string        | not null                             |
 | `telephone_number` | string        | not null                             |
 | `fulfilled`        | boolean       | not null                             |
