@@ -1,11 +1,15 @@
 ## Front End Routing
 Our components are organized as follows:
 
-* Root
-  * App
-    * NavBar
-    * (main component goes here)
-    * Footer
+__Root__
+* App
+  * NavBar
+    - Search Component
+    - Profile Components
+  * (main component goes here)
+  * Footer
+    - Link-Nav Component
+    - Policy Component
 
 <br/>
 
