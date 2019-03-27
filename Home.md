@@ -1,7 +1,7 @@
 Welcome to the handmade wiki!
 
 # Handmade Design Documents
-View Live 
+[View Live](http://handmade-with-love.herokuapp.com/#/) 
 
 * [MVP List](https://github.com/r0ckf0rd/handmade/wiki/MVP-List)
 * [Database Schema](https://github.com/r0ckf0rd/handmade/wiki/Database-Schema)
