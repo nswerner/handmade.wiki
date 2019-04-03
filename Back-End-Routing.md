@@ -1,5 +1,5 @@
 # HTML
-* `GET /' StaticPagesController#root
+* `GET /` - StaticPagesController#root
 # API Endpoints
 ## users
 * `GET /api/users/:id` - returns the users information including: profile information, orders, sales, listed products, and reviews
