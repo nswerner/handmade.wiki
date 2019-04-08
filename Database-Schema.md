@@ -92,7 +92,6 @@
 * the relationship between `cart_id` and `product_id` is indexed and unique
 * `user_id` references a shopping `User`
 * `product_id` refers to a `Product`
-* `order_id` references a transaction on the Orders table
 * each `Shopping Cart Item` belongs to a `Product` that a `User` has in their `Shopping Cart`. 
 
 <br/>
